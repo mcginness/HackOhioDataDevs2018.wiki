@@ -7,3 +7,6 @@ Welcome to the HackOhioDataDevs2018 wiki!
 - compare word use over time
 - using python in VSCode
 - artist object
+
+Raleigh Link:
+https://code.visualstudio.com/docs/python/tutorial-django
